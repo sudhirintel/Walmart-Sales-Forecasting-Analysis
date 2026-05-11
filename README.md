@@ -1,5 +1,7 @@
 # 📊 Walmart Sales Forecasting \& Demand Analysis
 
+![Sales Forecast](images/forecast_store_1.png)
+
 ## Overview
 
 This project analyzes Walmart weekly sales data to identify sales trends, seasonality patterns, and forecast future demand using time-series analysis techniques.
@@ -28,6 +30,12 @@ This project analyzes Walmart weekly sales data to identify sales trends, season
 * Holiday periods significantly increase sales
 * Economic indicators influence customer demand
 * Sales forecasting helps optimize inventory planning
+
+## 📈 Forecasting Visualization
+
+![Actual vs Predicted](images/actual_vs_predicted_sales.png)
+
+![Seasonal Patterns](images/seasonal_patterns.png)
 
 ## Project Structure
 
